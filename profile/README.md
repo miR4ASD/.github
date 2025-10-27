@@ -11,6 +11,6 @@ Key features of mir4ASD:
 * Includes miRNAs with reported genetic variants — an underexplored area in ASD research 
 * Supports biomarker discovery, functional studies, and genetic research in ASD 
 
-An interface to the database can be found here: https://mir4ASD.github.io/mir4ASD
+An interface to the database can be found here: https://miR4ASD.github.io/miR4ASD
 
 If you use this database, please cite: (TBD: paper in prep)
