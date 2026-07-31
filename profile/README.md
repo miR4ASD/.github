@@ -4,7 +4,7 @@ miR4ASD is an open-access, literature-based database that compiles human microRN
 
 This resource is designed for researchers working in neurogenetics, transcriptomics, and biomarker discovery. Its goal is to enable rapid identification of previously reported miRNAs and support the selection of strong candidates for future ASD-focused studies. 
 
-Key features of *mir4ASD*: 
+Key features of *miR4ASD*: 
 
 * Integrates gene expression and miRNA profiling data from ASD-control studies  
 * Highlights tissue-specific expression patterns across brain and peripheral samples 
