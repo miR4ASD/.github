@@ -40,7 +40,8 @@
 ## 📚 Citation
 
 * If you use *miR4ASD* in your research, please cite the associated publication:
-Marques AR, Martiniano H, Vilela J, Vicente AM. *miR4ASD*: A Database of Human microRNAs Associated with Autism Spectrum Disorder. *Current Issues in Molecular Biology*. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
+  
+> Marques AR, Martiniano H, Vilela J, Vicente AM. *miR4ASD*: A Database of Human microRNAs Associated with Autism Spectrum Disorder. *Current Issues in Molecular Biology*. 2026; 48(10):1044. https://doi.org/10.3390/cimb48101044
 
 
 ## 💬 Contact and Feedback
